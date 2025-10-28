@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0d1117;
+    color: #c9d1d9;
+    overflow-x: hidden;
+}
+
+.timeline-container {
+    position: relative;
+}
+
+.timeline-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 6px;
+    background: linear-gradient(to bottom, #10b981, #3b82f6);
+    transform: translateX(-50%);
+    z-index: 10;
+}
+
+@media (max-width: 768px) {
+    .timeline-container::before {
+        left: 20px;
+        transform: translateX(0);
+    }
+}
+
+.animated-item {
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out, box-shadow 0.3s ease;
+}
+
+.milestone-dot {
+    position: sticky;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.timeline-item-left .milestone-dot {
+    right: -34px;
+}
+
+.social-icons a {
+    font-size: 1.75rem;
+    color: #9ca3af;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #818cf8;
+}
+
+#weather-widget .weather-icon {
+    width: 60px;
+    height: 60px;
+    margin-right: 1rem;
+}
